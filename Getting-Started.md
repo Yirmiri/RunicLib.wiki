@@ -15,5 +15,4 @@ A list of TipsyLib versions can be [found here](https://www.curseforge.com/minec
 Here is an example of the properties being set for v1.0.1 in gradle.properties
 ```java
 tipsylib_version=880879:5253649
-tipsylib_version_range=[1.0.1,)
 ```
