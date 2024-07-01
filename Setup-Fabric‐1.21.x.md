@@ -3,7 +3,7 @@
 Add this to your `build.gradle`
 ```repositories {
     maven { url "https://www.cursemaven.com" }
-}```
+}
 
 ```dependencies {
 modImplementation "curse.maven:tipsylib-${tipsylib_version}"
