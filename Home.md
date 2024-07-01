@@ -4,6 +4,7 @@
 ## Wiki Pages
 * [Getting Started](https://github.com/Yirmiri/TipsyLib/wiki/Getting-Started)
 * [Beneficial Effects](https://github.com/Yirmiri/TipsyLib/wiki/Beneficial-Effects)
+* [Neutral Effects](https://github.com/Yirmiri/TipsyLib/wiki/Neutral-Effects)
 
 **Note -** _Some information may not be accurate if you are using older versions. The information contained within this wiki tries to always be updated for the latest release of the mod but may not always be the case. A date will be placed at the bottom of each page to inform on when the last update for that page was._
 
