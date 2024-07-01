@@ -2,7 +2,10 @@
 ![](https://github.com/Yirmiri/Yirmiri/raw/main/BH_TL_header.png)
 
 ## Wiki Pages
+**[Develop]**
 * [Getting Started](https://github.com/Yirmiri/TipsyLib/wiki/Getting-Started)
+
+**[Content]**
 * [Beneficial Effects](https://github.com/Yirmiri/TipsyLib/wiki/Beneficial-Effects)
 * [Neutral Effects](https://github.com/Yirmiri/TipsyLib/wiki/Neutral-Effects)
 * [Harmful Effects](https://github.com/Yirmiri/TipsyLib/wiki/Harmful-Effects)
