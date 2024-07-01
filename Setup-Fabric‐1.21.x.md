@@ -1,4 +1,4 @@
-# Repositories
+# Adding TipsyLib as a Dependency
 ```java
 repositories {
     maven { url "https://www.cursemaven.com" }
