@@ -16,3 +16,5 @@ Here is an example of the properties being set for v1.0.1 in gradle.properties
 ```java
 tipsylib_version=880879:5253649
 ```
+
+Page last updated: **7/1/24**
