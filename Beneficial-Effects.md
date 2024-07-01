@@ -1,4 +1,3 @@
-# Beneficial Effects
 ## Tough Skin
 - Added Prior to 1.20.1-2.0.8
 - Grants immunity to explosive damage
